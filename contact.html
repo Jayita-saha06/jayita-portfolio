@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Me</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background: linear-gradient(to right, #00adb5, #393e46);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        /* NAVBAR */
+        nav {
+            background-color: #1f1f1f;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            color: #00adb5;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav ul li a:hover {
+            color: #00adb5;
+        }
+
+        /* CONTACT SECTION */
+        .contact-section {
+            background-color: white;
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 50px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .contact-section h2 {
+            text-align: center;
+            color: #00adb5;
+            margin-bottom: 10px;
+        }
+
+        .contact-section p {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #555;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .info-box {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .info-box i {
+            font-size: 24px;
+            color: #00adb5;
+        }
+
+        .info-box span {
+            font-size: 16px;
+        }
+
+        /* SOCIAL ICONS */
+        .social {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .social a {
+            margin: 0 10px;
+            color: #00adb5;
+            font-size: 22px;
+            transition: transform 0.3s;
+        }
+
+        .social a:hover {
+            transform: scale(1.2);
+            color: #393e46;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">MyPortfolio</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="contact-section">
+    <h2>Contact Me</h2>
+    <p>Feel free to reach out for academic or learning related discussions.</p>
+
+    <div class="contact-info">
+        <div class="info-box">
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:sahajayita.official@gmail.com"> sahajayita.official@gmail.com</a>
+        </div>
+
+        <div class="info-box">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+916296502016">+91 6296502016</a>
+        </div>
+
+        <div class="info-box">
+            <i class="fa-solid fa-location-dot"></i>
+            <a href="https://maps.google.com/?q=Gopalnagar,West Bengal, India">Gopalnagar,West Bengal, India</a>
+        </div>
+    </div>
+    <div class="social">
+        <a href="https://t.me/jayita_saha" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+        <a href="https://www.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://twitter.com" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+    </div>
+</section>
+
+</body>
+</html>
